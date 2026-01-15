@@ -216,4 +216,3 @@ if submit:
     st.subheader("📊 Cluster Characteristics")
     st.dataframe(profile.loc[user_cluster].to_frame("Average"))
 
-st.caption("Full-column input • joblib persistence • interview-ready")
